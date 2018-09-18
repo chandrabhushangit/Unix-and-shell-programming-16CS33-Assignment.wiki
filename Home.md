@@ -4,17 +4,17 @@
    dir :  List information about the FILEs (the current directory by default). Sort entries alphabetically if none of -c 
    ftuvSUX nor --sort.
 
- -f:
+1) -f:
    do not sort, enable -aU, disable -ls --color
 
- -F, --classify
+2) -F, --classify
    append indicator (one of */=>@|) to entries
 
- --file-type
+3) --file-type
  likewise, except do not append '*'
 
- --format=WORD
+ 4)--format=WORD
 across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
 
---full-time
+ 5)-full-time
 like -l --time-style=full-iso
